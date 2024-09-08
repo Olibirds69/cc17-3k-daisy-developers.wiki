@@ -1,5 +1,5 @@
 # DAISY (Differently-abled's Assistive Interpreting System)
-- **Navigating Life with Ease and Inclusion.**
+   **Navigating Life with Ease and Inclusion.**
 
 ## SDG Alignment
 
@@ -17,10 +17,10 @@ DAISY addresses several United Nations Sustainable Development Goals (SDGs), inc
 - PWDs (Persons with Visual Impairment, Persons with Mobility Challenges, Persons with Hearing Impairment, and Persons with Speech Impairment).
 
 ## Idea/Concept
-- Goal/Problem: D.A.I.S.Y. essentially seeks to establish a more inclusive and accessible environment in the City of Baguio by bridging the gap between PWDs and the broader community by offering them necessary tools, resources, and support.
-- Benchmarks: By conducting surveys to the users to assess PWD satisfaction with app’s features and functionality.
-- Objective Achievable: Yes, with the right time management and proper allocation of resources the objective is achievable.
-- Application relevant: The DAISY application is highly relevant due to its focus on a critical social issue and innovative use of technology, and its alignment with smart city.
+- **Goal/Problem:** D.A.I.S.Y. essentially seeks to establish a more inclusive and accessible environment in the City of Baguio by bridging the gap between PWDs and the broader community by offering them necessary tools, resources, and support.
+- **Benchmarks:** By conducting surveys to the users to assess PWD satisfaction with app’s features and functionality.
+- **Objective Achievable:** Yes, with the right time management and proper allocation of resources the objective is achievable.
+- **Application relevant:** The DAISY application is highly relevant due to its focus on a critical social issue and innovative use of technology, and its alignment with smart city.
 
 ## Project Timeline
 - Week 1-2: Learning and research
@@ -37,22 +37,3 @@ DAISY addresses several United Nations Sustainable Development Goals (SDGs), inc
 - **PWD Database:** As an admin, I should be able to securely Create, Read, Update, & Delete PWD information in the app’s database so it’s easy to access for government services and will stay protected.
 
 
-
-
-## Installation
-
-1. Clone the repository:
-    ```bash
-    git clone https://github.com/Olibirds69/cc17-3k-daisy-developers.git
-    ```
-2. Open the project in Android Studio.
-3. Sync Gradle and build the project.
-4. Run the app on an emulator or a physical device.
-
-## Contributions
-
-Contributions are welcome! Feel free to open a pull request or file an issue to report bugs or suggest improvements.
-
----
-
-You can modify it further to fit the specifics of your project repository!
