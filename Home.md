@@ -1,4 +1,3 @@
-cc17-3k-daisy-developers WIKI
 # DAISY (Differently-abled's Assistive Interpreting System)
 
 DAISY is a mobile application designed to enhance accessibility for People With Disabilities (PWDs), aiming to improve social inclusion and quality of life. The app offers essential features such as sign language translation, voice guidance, money detection, and a mileage system, helping users navigate everyday challenges more easily.
