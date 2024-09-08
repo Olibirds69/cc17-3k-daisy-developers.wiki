@@ -1,7 +1,5 @@
 # DAISY (Differently-abled's Assistive Interpreting System)
 
-DAISY is a mobile application designed to enhance accessibility for People With Disabilities (PWDs), aiming to improve social inclusion and quality of life. The app offers essential features such as sign language translation, voice guidance, money detection, and a mileage system, helping users navigate everyday challenges more easily.
-
 ## Key Features
 
 - **Sign Language Translator:** Converts spoken language into sign language.
@@ -13,9 +11,35 @@ DAISY is a mobile application designed to enhance accessibility for People With 
 ## SDG Alignment
 
 DAISY addresses several United Nations Sustainable Development Goals (SDGs), including:
-- **Goal 3:** Good Health and Well-being
-- **Goal 4:** Quality Education
-- **Goal 9:** Industry, Innovation, and Infrastructure
+- **SDG 3:** Good Health and Well-being
+- **SDG 4:** Quality Education
+- **SDG 10:** Reduce Inequality
+
+##Targer Users
+- PWDs (Persons with Visual Impairment, Persons with Mobility Challenges, Persons with Hearing Impairment, and Persons with Speech Impairment).
+
+##Explanation of the chosen SDG
+- SDG 3: With features like voice guide and sign language translation, we aim to enhance accessibility for improved social interactions and daily services.
+- SDG 4: Accessibility features such as sign language translations can provide education through real-time assistance communications.
+- SDG 10: The core goal of DAISY is to reduce inequalities faced by PWDs in accessing services and social interactions.
+
+##Idea/Concept
+- Goal/ problem
+   -D.A.I.S.Y. essentially seeks to establish a more inclusive and accessible environment in the City of Baguio by bridging the gap between PWDs and the 
+    broader community by offering them necessary tools, resources, and support.
+- Benchmarks 
+   -By conducting surveys to the users to assess PWD satisfaction with app’s features and functionality.
+- Objective Achievable
+   -Yes, with the right time management and proper allocation of resources the objective is achievable.
+- Application relevant
+   -The DAISY application is highly relevant due to its focus on a critical social issue and innovative use of technology, and its alignment with smart 
+    city.
+
+##Project Timeline
+
+
+
+
 
 
 ## Installation
