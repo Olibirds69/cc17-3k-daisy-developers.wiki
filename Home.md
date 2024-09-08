@@ -23,11 +23,11 @@ DAISY addresses several United Nations Sustainable Development Goals (SDGs), inc
 - **Application relevant:** The DAISY application is highly relevant due to its focus on a critical social issue and innovative use of technology, and its alignment with smart city.
 
 ## Project Timeline
-- Week 1-2: Learning and research
-- Week 3-5: UI/UX development
-- Week 6-10: Core feature development
-- Week 10-12: Testing and debugging
-- Week 12-14: revision and error fixing
+- **Week 1-2:** Learning and research
+- **Week 3-5:** UI/UX development
+- **Week 6-10:** Core feature development
+- **Week 10-12:** Testing and debugging
+- **Week 12-14:** Revision and error fixing
 
 ## Features in story format
 - **Sign Language Translator:** As a user, I should be able to translate my sign language into text or speech so I can communicate easily with others.
