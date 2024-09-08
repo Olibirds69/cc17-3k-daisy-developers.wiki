@@ -1,13 +1,5 @@
 # DAISY (Differently-abled's Assistive Interpreting System)
 
-## Key Features
-
-- **Sign Language Translator:** Converts spoken language into sign language.
-- **Voice Guidance:** Assists visually impaired users with voice navigation.
-- **Money Detection:** Identifies and reads out money denominations for the visually impaired.
-- **Mileage System:** Tracks service usage to offer rewards and benefits.
-- **PWD Database:** Manages PWD profiles for better access to services.
-
 ## SDG Alignment
 
 DAISY addresses several United Nations Sustainable Development Goals (SDGs), including:
@@ -15,7 +7,7 @@ DAISY addresses several United Nations Sustainable Development Goals (SDGs), inc
 - **SDG 4:** Quality Education
 - **SDG 10:** Reduce Inequality
 
-## Targer Users
+## Target Users
 - PWDs (Persons with Visual Impairment, Persons with Mobility Challenges, Persons with Hearing Impairment, and Persons with Speech Impairment).
 
 ## Explanation of the chosen SDG
@@ -36,8 +28,18 @@ DAISY addresses several United Nations Sustainable Development Goals (SDGs), inc
     city.
 
 ## Project Timeline
+- Week 1-2: Learning and research
+- Week 3-5: UI/UX development
+- Week 6-10: Core feature development
+- Week 10-12: Testing and debugging
+- Week 12-14: revision and error fixing
 
-
+## Features in story format
+- **Sign Language Translator:** As a user, I should be able to translate my sign language into text or speech so I can communicate easily with others.
+- **Voice Guidance:** As a user, I should be able to use the app’s voice guidance feature to find my way around places on my own.
+- **Mileage System:** As a user, I should be able to earn mileage points by using the app for government transactions and services.
+- **Money Detection:** As a user, I should be able to use the app’s money detection feature to identify the denominations of bills using my phone’s camera so I can handle payments by myself.
+- **PWD Database:** As an admin, I should be able to securely Create, Read, Update, & Delete PWD information in the app’s database so it’s easy to access for government services and will stay protected.
 
 
 
