@@ -30,13 +30,12 @@ DAISY addresses several United Nations Sustainable Development Goals (SDGs), inc
 - **Week 12-14:** Revision and error fixing
 
 ## Features in story format
-## Users
+### Users
 - **Sign Language Translator:** As a user, I should be able to translate my sign language into text or speech so I can communicate easily with others.
 - **Voice Guidance:** As a user, I should be able to use the app’s voice guidance feature to find my way around places on my own.
 - **Mileage System:** As a user, I should be able to earn mileage points by using the app for government transactions and services.
 - **Money Detection:** As a user, I should be able to use the app’s money detection feature to identify the denominations of bills using my phone’s camera so I can handle payments by myself.
-
-## Admin
+### Admin
 - **PWD Database:** As an admin, I should be able to securely Create, Read, Update, & Delete PWD information in the app’s database so it’s easy to access for government services and will stay protected.
 
 
