@@ -15,15 +15,15 @@ DAISY addresses several United Nations Sustainable Development Goals (SDGs), inc
 - **SDG 4:** Quality Education
 - **SDG 10:** Reduce Inequality
 
-##Targer Users
+## Targer Users
 - PWDs (Persons with Visual Impairment, Persons with Mobility Challenges, Persons with Hearing Impairment, and Persons with Speech Impairment).
 
-##Explanation of the chosen SDG
+## Explanation of the chosen SDG
 - SDG 3: With features like voice guide and sign language translation, we aim to enhance accessibility for improved social interactions and daily services.
 - SDG 4: Accessibility features such as sign language translations can provide education through real-time assistance communications.
 - SDG 10: The core goal of DAISY is to reduce inequalities faced by PWDs in accessing services and social interactions.
 
-##Idea/Concept
+## Idea/Concept
 - Goal/ problem
    -D.A.I.S.Y. essentially seeks to establish a more inclusive and accessible environment in the City of Baguio by bridging the gap between PWDs and the 
     broader community by offering them necessary tools, resources, and support.
@@ -35,7 +35,7 @@ DAISY addresses several United Nations Sustainable Development Goals (SDGs), inc
    -The DAISY application is highly relevant due to its focus on a critical social issue and innovative use of technology, and its alignment with smart 
     city.
 
-##Project Timeline
+## Project Timeline
 
 
 
