@@ -1,5 +1,5 @@
 # DAISY (Differently-abled's Assistive Interpreting System)
-   **Navigating Life with Ease and Inclusion.**
+   ### Navigating Life with Ease and Inclusion.
 
 ## SDG Alignment
 
